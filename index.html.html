@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form action="#" method="post">
+    
+    <!-- Text -->
+    Name: <br>
+    <input type="text" name="name" placeholder="Enter your name" required>
+    <br><br>
+
+    <!-- Email -->
+    Email: <br>
+    <input type="email" name="email" placeholder="Enter your email" required>
+    <br><br>
+
+    <!-- Password -->
+    Password: <br>
+    <input type="password" name="password" placeholder="Enter password" required>
+    <br><br>
+
+    <!-- Number -->
+    Age: <br>
+    <input type="number" name="age" min="1" max="100">
+    <br><br>
+
+    <!-- Radio -->
+    Gender: <br>
+    <input type="radio" name="gender" value="male"> Male  
+    <input type="radio" name="gender" value="female"> Female  
+    <input type="radio" name="gender" value="other"> Other  
+    <br><br>
+
+    <!-- Checkbox -->
+    Skills: <br>
+    <input type="checkbox" name="skills" value="java"> Java  
+    <input type="checkbox" name="skills" value="python"> Python  
+    <input type="checkbox" name="skills" value="web"> Web Development  
+    <br><br>
+
+    <!-- Dropdown -->
+    Course: <br>
+    <select name="course">
+        <option value="">Select course</option>
+        <option value="cse">CSE</option>
+        <option value="ece">ECE</option>
+        <option value="mech">MECH</option>
+    </select>
+    <br><br>
+
+    <!-- Textarea -->
+    Address: <br>
+    <textarea name="address" rows="4" cols="30"></textarea>
+    <br><br>
+
+    <!-- Date -->
+    Date of Birth: <br>
+    <input type="date" name="dob">
+    <br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
